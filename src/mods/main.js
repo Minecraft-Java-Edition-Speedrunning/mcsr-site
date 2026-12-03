@@ -259,6 +259,9 @@ function nicelyJoin(elements) {
 
 function getIncompatibilityAndDependencyText(mod, version, obsoleteMods) {
     let res = ""
+    if (version.license != undefined) {
+        res += "\nLicensed as " + version.license
+    }
     if (mod.incompatibilities != undefined) {
         const incompatibilities = mod.incompatibilities
             .filter(it => !obsoleteMods.includes(it) && modFromModid(it) != undefined)
