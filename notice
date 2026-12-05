@@ -1,0 +1,8 @@
+the original works in this project are made available under the terms of the mpl-2.0 license
+
+contents of /src/queue/ are a fork of queueclient-web [1] and are a derivative work under the gpl-3.0-or-later license
+
+the relevant license texts can be found in /license/
+
+
+[1]: https://github.com/randomidiot13/queueclient-web
