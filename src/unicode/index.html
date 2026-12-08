@@ -21,7 +21,6 @@
             navigator.clipboard.writeText([...text][1])
         }
     
-        // Arabic Presentation Forms-B block (U+FE70-U+FEFF), CJK Unified Ideographs block (U+4E00–9FFF), Hangul Syllables block (U+AC00-U+D7AF), and Hiragana and Katakana blocks (U+3040-U+30FF).
         function map_block(codepoint) {
             if (codepoint >= 0xfe70 && codepoint <= 0xfeff) return "Arabic Presentation Forms-B"
             if (codepoint >= 0x4e00 && codepoint <= 0x9fff) return "CJK Unified Ideographs"
@@ -88,6 +87,7 @@
         <h1 class="mojangles">Character Checker</h1>
     </header>
     <br>
+    <p>notice: this webpage is not related to any current rules</p><br>
     <p>check if character is in one of the disallowed Unicode blocks</p><br>
     <input type=text size=1 id=legal_char>
     <button onclick=check_legal()>legal?</button><br><br>

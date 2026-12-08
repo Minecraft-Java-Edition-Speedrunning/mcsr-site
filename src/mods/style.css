@@ -7,255 +7,259 @@
 } */
 
 a.external-pdf {
-    background: url("/images/pdf.png") center right no-repeat;
-    padding-right: 20px;
+  background: url("/images/pdf.png") center right no-repeat;
+  padding-right: 20px;
 }
 
-h1, p {
-    margin: auto;
+h1,
+h2,
+h3,
+p {
+  margin: auto;
 }
 
 ul {
-    list-style-type: square;
-    padding: 10px 0px 10px 20px;
-    margin: 0;
+  list-style-type: square;
+  padding: 10px 0px 10px 20px;
+  margin: 0;
 }
 
 a.button {
-    cursor: pointer;
-    text-decoration: none;
-    background: rgb(55, 50, 98);
-    padding: 5px 7px 5px 7px;
-    color: snow;
-    display: inline-block;
-    margin: 5px;
-    margin-left: 0;
+  cursor: pointer;
+  text-decoration: none;
+  background: rgb(55, 50, 98);
+  padding: 5px 7px 5px 7px;
+  color: snow;
+  display: inline-block;
+  margin: 5px;
+  margin-left: 0;
 }
 
 a.button-link {
-    text-decoration: none;
+  text-decoration: none;
 }
 
 a.button-link:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 .options {
-    display: flex;
-    flex-wrap: wrap;
-    max-width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 600px;
 }
 
 .options>div {
-    white-space: nowrap;
-    flex-grow: 1;
+  white-space: nowrap;
+  flex-grow: 1;
 }
 
 .options p {
-    padding-bottom: 5px;
-    font-weight: bold;
+  padding-bottom: 5px;
+  font-weight: bold;
 }
 
 .options input {
-    margin: auto;
+  margin: auto;
 }
 
 #mods {
-    position: relative;
+  position: relative;
 }
 
 #mods>h2 {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
 #mods>p {
-    margin: 0;
-    padding-top: 5px;
-    padding-bottom: 10px;
+  margin: 0;
+  padding-top: 5px;
+  padding-bottom: 10px;
 }
 
 summary {
-    list-style: none;
-    display: flex;
-    padding: 6px;
-    padding-top: 5px;
-    user-select: none;
+  list-style: none;
+  display: flex;
+  padding: 6px;
+  padding-top: 5px;
+  user-select: none;
 }
 
 [open]:not(.hide-arrow) summary {
-    border-bottom: 1px solid snow;
+  border-bottom: 1px solid snow;
 }
 
 :root {
-    --symbol: ">";
-    --link: skyblue;
-    /* --link: #bb86fc; */
-    --checkbox: #bb86fc;
-    --background: canvas;
-    color-scheme: dark;
+  --symbol: ">";
+  --link: skyblue;
+  /* --link: #bb86fc; */
+  --checkbox: #bb86fc;
+  --background: canvas;
+  color-scheme: dark;
 }
 
 summary::before {
-    content: ">";
+  content: ">";
 }
 
 summary.legal-listing::before {
-    content: var(--symbol);
+  content: var(--symbol);
 }
 
 summary span {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 [open] summary::before {
-    content: "v";
+  content: "v";
 }
 
 span.name-align {
-    flex-grow: 1;
-    padding-left: 5px;
-    padding-right: 5px;
+  flex-grow: 1;
+  padding-left: 5px;
+  padding-right: 5px;
 }
 
 summary::before,
 input+label::before {
-    font-family: Consolas, monaco, monospace;
+  font-family: Consolas, monaco, monospace;
 }
 
 .mod-entry p {
-    /* yikes */
-    padding: 10px;
-    padding-top: 8px;
-    /* padding-left: 22px; */
-    font-size: 16px;
+  /* yikes */
+  padding: 10px;
+  padding-top: 8px;
+  /* padding-left: 22px; */
+  font-size: 16px;
 }
 
 .mod-entry {
-    max-width: 800px;
-    border: 1px solid snow;
-    border-bottom: 0;
-    font-size: 18px;
+  max-width: 800px;
+  border: 1px solid snow;
+  border-bottom: 0;
+  font-size: 18px;
 }
 
 .mod-entry:last-child {
-    border: 1px solid snow;
+  border: 1px solid snow;
 }
 
 body {
-    font-family: "DejaVu Sans";
-    background-color: var(--background);
-    color: snow;
-    max-width: 960px;
-    margin: 20px;
+  font-family: "DejaVu Sans";
+  background-color: var(--background);
+  color: snow;
+  max-width: 960px;
+  margin: 20px;
 }
 
 hr {
-    border: 0px;
-    margin: 0px;
-    padding: 3px;
+  border: 0px;
+  margin: 0px;
+  padding: 3px;
 }
 
 a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 a {
-    color: var(--link);
-    text-decoration: none;
+  color: var(--link);
+  text-decoration: none;
 }
 
 summary>span:not(.name-align) {
-    font-size: 14px;
+  font-size: 14px;
 }
 
 summary>* {
-    align-self: center;
+  align-self: center;
 }
 
 input:is([type="checkbox"], [type="radio"])+label::before {
-    color: var(--checkbox);
-    padding-bottom: 2px;
-    white-space: nowrap;
+  color: var(--checkbox);
+  padding-bottom: 2px;
+  white-space: nowrap;
 }
 
 input:is([type="checkbox"], [type="radio"])+label:hover {
-    cursor: pointer;
+  cursor: pointer;
 }
 
 .options input:is([type="checkbox"], [type="radio"])+label::before {
-    padding-right: 10px;
+  padding-right: 10px;
 }
 
 input[type="checkbox"]+label::before {
-    content: "[ ]";
+  content: "[ ]";
 }
 
 input[type="checkbox"]:checked+label::before {
-    content: "[x]";
+  content: "[x]";
 }
 
 input[type="radio"]+label::before {
-    content: "[ ]";
+  content: "[ ]";
 }
 
 input[type="radio"]:checked+label::before {
-    content: "[o]";
+  content: "[o]";
 }
 
 input[type="checkbox"].auto-dependency+label::before {
-    content: "[+]";
-    color: cornflowerblue;
+  content: "[+]";
+  color: cornflowerblue;
 }
 
 /* don't need the :not(:checked) because the tag gets removed if the box is selected, but it's more specific */
 input[type="checkbox"].incompatible+label::before {
-    content: "[/]";
-    color: grey;
+  content: "[/]";
+  color: grey;
 }
 
 input[type="checkbox"].missing-dependency+label::before {
-    content: "[!]";
-    color: red;
+  content: "[!]";
+  color: red;
 }
 
 input[type="checkbox"].override-incompatible+label::before {
-    content: "[#]";
-    color: pink;
+  content: "[#]";
+  color: pink;
 }
 
 .hidden {
-    display: none !important;
+  display: none !important;
 }
 
 .hide-arrow>summary::before {
-    content: ""
+  content: ""
 }
 
-#accessibility-warning, #optifine-warning {
-    position: absolute;
-    top: 300px;
-    border: 1px solid snow;
-    background-color: var(--background);
-    left: 35px;
-    right: 35px;
-    top: 25%;
-    /* .mod_entry width - left - right - padding-left - padding-right */
-    max-width: 710px;
-    padding: 10px;
+#accessibility-warning,
+#optifine-warning {
+  position: absolute;
+  top: 300px;
+  border: 1px solid snow;
+  background-color: var(--background);
+  left: 35px;
+  right: 35px;
+  top: 25%;
+  /* .mod_entry width - left - right - padding-left - padding-right */
+  max-width: 710px;
+  padding: 10px;
 }
 
 .disabled {
-    color: grey !important;
-    pointer-events: none;
+  color: grey !important;
+  pointer-events: none;
 }
 
 #version-dropdown {
-    max-width: 130px;
-    width: 95%;
-    /* border: 1px solid snow;
+  max-width: 130px;
+  width: 95%;
+  /* border: 1px solid snow;
     color: snow;
     background-color: var(--background);
     padding: 5px;
@@ -264,11 +268,11 @@ input[type="checkbox"].override-incompatible+label::before {
 }
 
 h1 {
-    font-size: 44px;
-    font-weight: normal;
+  font-size: 44px;
+  font-weight: normal;
 }
 
 .mojangles {
-    font-family: Mojangles;
-    text-shadow: .1em .1em 0 rgb(from currentcolor calc(r * 0.25) calc(g * 0.25) calc(b * 0.25));
+  font-family: Mojangles;
+  text-shadow: .1em .1em 0 rgb(from currentcolor calc(r * 0.25) calc(g * 0.25) calc(b * 0.25));
 }
