@@ -8,7 +8,7 @@ import RevAll from "gulp-rev-all"
 fs.rmSync("dist", { recursive: true, force: true })
 fs.cpSync("src", "dist", { recursive: true })
 
-gulp.src(["src/**{html, css, js}", "!src/vendor/**" ])
+gulp.src(["src/**{html,css,js}", "!src/vendor/**" ])
     .pipe(RevAll.revision({ dontRenameFile: [ ".html" ] }))
     .pipe(gulp.dest("dist"))
 
